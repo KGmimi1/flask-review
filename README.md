@@ -23,5 +23,5 @@ python -m pytest -q
 - `/about` — About this laboratory project
 
 Ожидаемые ответы:
-- `/` → Hello, World!
-- `/about` → About this laboratory project
+- Hello, World!
+- About this laboratory project
