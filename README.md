@@ -21,3 +21,7 @@ python -m pytest -q
 ## Доступные URL
 - `/` — Hello, World!
 - `/about` — About this laboratory project
+
+Ожидаемые ответы:
+- `/` → Hello, World!
+- `/about` → About this laboratory project
