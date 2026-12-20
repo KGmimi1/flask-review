@@ -17,3 +17,11 @@ python app.py
 
 ## Тесты
 python -m pytest -q
+
+## Доступные URL
+- `/` — Hello, World!
+- `/about` — About this laboratory project
+
+Ожидаемые ответы:
+- Hello, World!
+- About this laboratory project
