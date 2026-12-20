@@ -1,4 +1,4 @@
-# Flask Review
+# Flask Review Project — A
 
 Учебный Flask-проект лабораторной работы 2.
 
