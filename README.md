@@ -1,4 +1,6 @@
-# Flask Review Project — B
+
+# Flask Review Project
+
 
 Учебный Flask-проект лабораторной работы 2.
 
